@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "cdnBase": "https://cdn.jsdelivr.net/gh/adimhsd/e-invitation-music@main/",
+  "tracks": [
+    {
+      "id": "kenny-g-forever-in-love",
+      "title": "Forever in Love",
+      "artist": "Kenny G",
+      "mood": "Romantis & Hangat",
+      "categories": ["wedding", "tasyakuran", "aqiqah", "khitanan", "custom"],
+      "file": "audio/kenny-g-forever-in-love.mp3",
+      "url": "https://cdn.jsdelivr.net/gh/adimhsd/e-invitation-music@main/audio/kenny-g-forever-in-love.mp3"
+    },
+    {
+      "id": "kenny-g-first-love-piano",
+      "title": "First Love (Piano Instrumental)",
+      "artist": "Kenny G",
+      "mood": "Lembut & Elegan",
+      "categories": ["wedding", "aqiqah", "tasyakuran", "custom"],
+      "file": "audio/kenny-g-first-love-piano.mp3",
+      "url": "https://cdn.jsdelivr.net/gh/adimhsd/e-invitation-music@main/audio/kenny-g-first-love-piano.mp3"
+    },
+    {
+      "id": "enya-kenny-g-relax-musica-romantica",
+      "title": "Relax (Musica Romantica)",
+      "artist": "Enya & Kenny G",
+      "mood": "Tenang & Syahdu",
+      "categories": ["wedding", "khitanan", "tasyakuran", "pengajian", "halal_bihalal", "custom"],
+      "file": "audio/enya-kenny-g-relax-musica-romantica.mp3",
+      "url": "https://cdn.jsdelivr.net/gh/adimhsd/e-invitation-music@main/audio/enya-kenny-g-relax-musica-romantica.mp3"
+    },
+    {
+      "id": "kenny-g-love-songs",
+      "title": "Love Songs",
+      "artist": "Kenny G",
+      "mood": "Romantis Klasik",
+      "categories": ["wedding", "reunion", "gathering", "custom"],
+      "file": "audio/kenny-g-love-songs.mp3",
+      "url": "https://cdn.jsdelivr.net/gh/adimhsd/e-invitation-music@main/audio/kenny-g-love-songs.mp3"
+    },
+    {
+      "id": "kenny-g-paradise",
+      "title": "Paradise",
+      "artist": "Kenny G",
+      "mood": "Ceria & Santai",
+      "categories": ["birthday", "gathering", "reunion", "wedding", "custom"],
+      "file": "audio/kenny-g-paradise.mp3",
+      "url": "https://cdn.jsdelivr.net/gh/adimhsd/e-invitation-music@main/audio/kenny-g-paradise.mp3"
+    },
+    {
+      "id": "kenny-g-waiting-for-you",
+      "title": "Waiting for You",
+      "artist": "Kenny G",
+      "mood": "Mellow & Intim",
+      "categories": ["wedding", "reunion", "custom"],
+      "file": "audio/kenny-g-waiting-for-you.mp3",
+      "url": "https://cdn.jsdelivr.net/gh/adimhsd/e-invitation-music@main/audio/kenny-g-waiting-for-you.mp3"
+    },
+    {
+      "id": "kenny-g-my-heart-will-go-on-instrumental",
+      "title": "My Heart Will Go On (Instrumental)",
+      "artist": "Kenny G",
+      "mood": "Sakral & Emosional",
+      "categories": ["wedding", "tasyakuran", "custom"],
+      "file": "audio/kenny-g-my-heart-will-go-on-instrumental.mp3",
+      "url": "https://cdn.jsdelivr.net/gh/adimhsd/e-invitation-music@main/audio/kenny-g-my-heart-will-go-on-instrumental.mp3"
+    }
+  ]
+}
